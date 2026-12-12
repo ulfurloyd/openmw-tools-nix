@@ -1,5 +1,5 @@
 {
-  description = "Nix packages for the OpenMW moding ecosystem";
+  description = "Nix packages for the OpenMW modding ecosystem";
 
   inputs.nixpkgs.url = "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.zst";
 
@@ -15,9 +15,14 @@
         in {
           gocoverify = pkgs.callPackage ./packages/gocoverify {};
           lumenaire = pkgs.callPackage ./packages/lumenaire {};
+          openmw-validator = pkgs.callPackage ./packages/openmw-validator {};
 
           default = self.packages.${system}.gocoverify;
         }
       );
+
+      checks = forAllSystems (system: {
+        openmw-validator = self.packages.${system}.openmw-validator;
+      });
     };
 }
