@@ -21,6 +21,7 @@
           lumenaire = pkgs.callPackage ./packages/lumenaire { };
           openmw-validator = pkgs.callPackage ./packages/openmw-validator { };
           wraithguard-toolkit = pkgs.callPackage ./packages/wraithguard-toolkit { };
+          curldl = pkgs.callPackage ./packages/curldl { };
         }
       );
 
