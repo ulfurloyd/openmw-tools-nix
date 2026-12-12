@@ -31,7 +31,7 @@ let
       hash = "sha256-1DJ9qd6nJ2j5Qvgxu6paZK3KTXyJ8xQdp6gz08YAq5A=";
     };
 
-    patches = [];
+    patches = [ ];
   });
 
   curldlForUmo = curldl.overridePythonAttrs (_: {

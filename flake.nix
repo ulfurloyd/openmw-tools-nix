@@ -14,7 +14,15 @@
       packages = forAllSystems (
         system:
         let
-          pkgs = nixpkgs.legacyPackages.${system};
+          pkgs = import nixpkgs {
+            inherit system;
+            config.allowUnfreePredicate =
+              pkg:
+              builtins.elem (nixpkgs.lib.getName pkg) [
+                "7zz"
+                "uasm"
+              ];
+          };
         in
         {
           gocoverify = pkgs.callPackage ./packages/gocoverify { };
@@ -34,6 +42,8 @@
           lumenaire
           openmw-validator
           wraithguard-toolkit
+          curldl
+          umo
           ;
       });
 
