@@ -16,6 +16,7 @@
           gocoverify = pkgs.callPackage ./packages/gocoverify {};
           lumenaire = pkgs.callPackage ./packages/lumenaire {};
           openmw-validator = pkgs.callPackage ./packages/openmw-validator {};
+          wraithguard-toolkit = pkgs.callPackage ./packages/wraithguard-toolkit {};
 
           default = self.packages.${system}.gocoverify;
         }
