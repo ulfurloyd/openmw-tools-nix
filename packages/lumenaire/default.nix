@@ -34,8 +34,6 @@ buildGoModule {
   postInstall = ''
     install -Dm644 LICENSE $out/share/licenses/lumenaire/LICENSE
     install -Dm644 NOTICE.md $out/share/doc/lumenaire/NOTICE.md
-    install -d $out/share/licenses/lumenaire
-
     cp -r licenses/. $out/share/licenses/lumenaire/
   '';
 
