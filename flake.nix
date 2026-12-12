@@ -22,6 +22,9 @@
           openmw-validator = pkgs.callPackage ./packages/openmw-validator { };
           wraithguard-toolkit = pkgs.callPackage ./packages/wraithguard-toolkit { };
           curldl = pkgs.callPackage ./packages/curldl { };
+          umo = pkgs.callPackage ./packages/umo {
+            inherit (self.packages.${system}) curldl;
+          };
         }
       );
 
