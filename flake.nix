@@ -14,6 +14,8 @@
           pkgs = nixpkgs.legacyPackages.${system};
         in {
           gocoverify = pkgs.callPackage ./packages/gocoverify {};
+          lumenaire = pkgs.callPackage ./packages/lumenaire {};
+
           default = self.packages.${system}.gocoverify;
         }
       );
