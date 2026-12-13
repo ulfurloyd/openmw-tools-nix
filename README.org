@@ -1,0 +1,23 @@
+#+title: openmw-tools-nix
+#+author: ulfurloyd
+
+i made this for myself but it'll probably work for anyone on nixos (probably 27.05, current unstable).
+
+* steps or something
+1. add this URL to your flake inputs
+2. import the packages you see in ~flake.nix~ to home.packages or systemPackages:
+   #+begin_src nix
+   environment.systemPackages = [
+     pkgs.openmw
+     inputs.openmw-tools-nix.packages.${pkgs.stdenv.hostPlatform.system}.gocoverify
+     inputs.openmw-tools-nix.packages.${pkgs.stdenv.hostPlatform.system}.lumenaire
+     inputs.openmw-tools-nix.packages.${pkgs.stdenv.hostPlatform.system}.openmw-validator
+     inputs.openmw-tools-nix.packages.${pkgs.stdenv.hostPlatform.system}.wraithguard-toolkit
+   ];
+   #+end_src
+3. import the ~umo~ home module:
+   #+begin_src nix
+   imports = [
+     inputs.openmw-tools-nix.homeModules.umo
+   ];
+   #+end_src
