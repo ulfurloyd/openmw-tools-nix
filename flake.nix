@@ -33,6 +33,7 @@
           momw-configurator = pkgs.callPackage ./packages/momw-configurator { };
           delta-plugin = pkgs.callPackage ./packages/delta-plugin { };
           merged-lands = pkgs.callPackage ./packages/merged-lands { };
+          tes3cmd = pkgs.callPackage ./packages/tes3cmd { };
           umo = pkgs.callPackage ./packages/umo {
             inherit (self.packages.${system}) curldl;
           };
@@ -50,6 +51,7 @@
           momw-configurator
           delta-plugin
           merged-lands
+          tes3cmd
           ;
       });
 
