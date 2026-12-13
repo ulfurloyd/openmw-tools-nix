@@ -32,6 +32,7 @@
           curldl = pkgs.callPackage ./packages/curldl { };
           momw-configurator = pkgs.callPackage ./packages/momw-configurator { };
           delta-plugin = pkgs.callPackage ./packages/delta-plugin { };
+          merged-lands = pkgs.callPackage ./packages/merged-lands { };
           umo = pkgs.callPackage ./packages/umo {
             inherit (self.packages.${system}) curldl;
           };
@@ -48,6 +49,7 @@
           umo
           momw-configurator
           delta-plugin
+          merged-lands
           ;
       });
 
