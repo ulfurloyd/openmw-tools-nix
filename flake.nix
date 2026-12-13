@@ -35,6 +35,7 @@
           merged-lands = pkgs.callPackage ./packages/merged-lands { };
           tes3cmd = pkgs.callPackage ./packages/tes3cmd { };
           plox = pkgs.callPackage ./packages/plox { };
+          vfstool = pkgs.callPackage ./packages/vfstool { };
           umo = pkgs.callPackage ./packages/umo {
             inherit (self.packages.${system}) curldl;
           };
@@ -54,6 +55,7 @@
           merged-lands
           tes3cmd
           plox
+          vfstool
           ;
       });
 
