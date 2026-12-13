@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+mapfile -d '' staged_files < <(git diff --cached --name-only -z)
+[[ ${#staged_files[@]} -eq 0 ]] && exit 0
+
+nix fmt
+git add -- "${staged_files[@]}"
