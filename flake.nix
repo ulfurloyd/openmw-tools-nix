@@ -34,6 +34,7 @@
           delta-plugin = pkgs.callPackage ./packages/delta-plugin { };
           merged-lands = pkgs.callPackage ./packages/merged-lands { };
           tes3cmd = pkgs.callPackage ./packages/tes3cmd { };
+          plox = pkgs.callPackage ./packages/plox { };
           umo = pkgs.callPackage ./packages/umo {
             inherit (self.packages.${system}) curldl;
           };
@@ -52,6 +53,7 @@
           delta-plugin
           merged-lands
           tes3cmd
+          plox
           ;
       });
 
