@@ -31,6 +31,7 @@
           wraithguard-toolkit = pkgs.callPackage ./packages/wraithguard-toolkit { };
           curldl = pkgs.callPackage ./packages/curldl { };
           momw-configurator = pkgs.callPackage ./packages/momw-configurator { };
+          delta-plugin = pkgs.callPackage ./packages/delta-plugin { };
           umo = pkgs.callPackage ./packages/umo {
             inherit (self.packages.${system}) curldl;
           };
@@ -46,6 +47,7 @@
           curldl
           umo
           momw-configurator
+          delta-plugin
           ;
       });
 

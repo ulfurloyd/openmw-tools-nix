@@ -43,13 +43,13 @@ rustPlatform.buildRustPackage {
 
   postInstall = ''
     docDir="$out/share/doc/wraithguard-toolkit"
-  
+
     install -d "$docDir"
     install -Dm644 "$src"/{README.md,QUICKSTART.md,FAQ.md,MLOX_RULES.md,MERGED_LANDS.md,CHANGELOG.md,CREDITS.md} "$docDir/"
-  
+
     cp -r "$src/License" "$docDir/"
     chmod -R u+w "$docDir/License"
-  
+
     install -Dm644 "$src/viewer-shell/ui/LICENSE" "$docDir/License/page-GPL-2.0.txt"
     install -Dm644 "$src/viewer-shell/gardenfell/NOTICE" "$docDir/NOTICE"
   '';
