@@ -3,7 +3,9 @@
 
 i made this for myself but it'll probably work for anyone on nixos (probably 27.05, current unstable).
 
-* steps or something
+tested and verified to work with the i-heart-vanilla modlist for now.
+
+* installation
 1. add this URL to your flake inputs
 2. import the packages you see in ~flake.nix~ to home.packages or systemPackages:
    #+begin_src nix
@@ -13,6 +15,13 @@ i made this for myself but it'll probably work for anyone on nixos (probably 27.
      inputs.openmw-tools-nix.packages.${pkgs.stdenv.hostPlatform.system}.lumenaire
      inputs.openmw-tools-nix.packages.${pkgs.stdenv.hostPlatform.system}.openmw-validator
      inputs.openmw-tools-nix.packages.${pkgs.stdenv.hostPlatform.system}.wraithguard-toolkit
+     inputs.openmw-tools-nix.packages.${pkgs.stdenv.hostPlatform.system}.momw-configurator
+     inputs.openmw-tools-nix.packages.${pkgs.stdenv.hostPlatform.system}.plox
+     inputs.openmw-tools-nix.packages.${pkgs.stdenv.hostPlatform.system}.delta-plugin
+     inputs.openmw-tools-nix.packages.${pkgs.stdenv.hostPlatform.system}.merged-lands
+     inputs.openmw-tools-nix.packages.${pkgs.stdenv.hostPlatform.system}.tes3cmd
+     inputs.openmw-tools-nix.packages.${pkgs.stdenv.hostPlatform.system}.vfstool
+     inputs.openmw-tools-nix.packages.${pkgs.stdenv.hostPlatform.system}.umo
    ];
    #+end_src
 3. import the ~umo~ home module:
