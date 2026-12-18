@@ -34,7 +34,7 @@ let
   openmwTools = inputs.openmw-tools-nix.packages.${pkgs.stdenv.hostPlatform.system};
 in
 {
-  home.packages = [
+  home.packages = [ # or environment.systemPackages, doesn't matter
     pkgs.openmw
     openmwTools.gocoverify
     openmwTools.lumenaire
